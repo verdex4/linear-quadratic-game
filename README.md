@@ -7,7 +7,12 @@
 ```
 # Создание и активация виртуального окружения
 python -m venv .venv
-.venv/Scripts/Activate.ps1
+
+# Для Windows (PowerShell):
+.venv\Scripts\Activate.ps1
+
+# Для Linux / macOS:
+source .venv/bin/activate
 
 # Скачивание зависимостей
 pip install -r requirements.txt
